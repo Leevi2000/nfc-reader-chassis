@@ -8,6 +8,11 @@ Though, if the sizes are still a problem, there are the original FreeCAD files i
 Cutting off wire that is the length of NFC -readers side is adequate and will fit inside the chassis  
 Holes are designed for M3 heated inserts and M3 screws.
 
+Used components:  
+https://www.alibaba.com/product-detail/subject_1601072556117.html  
+https://www.alibaba.com/product-detail/subject_1601648451177.html
+
+
 <img width="4032" height="2268" alt="chassis" src="https://github.com/user-attachments/assets/b5d0d990-9547-4e0f-bd55-fd046ab302eb" />
 
 
